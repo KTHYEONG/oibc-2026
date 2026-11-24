@@ -31,7 +31,7 @@ Every rule below is a verified competition requirement. If a task conflicts with
 - **Bias toward action:** for data queries, scratch diagnostics, and root-cause isolation, execute immediately. Run experiments under `scratch/`. Never modify production code or commit in response to open-ended diagnostic questions.
 - **Inspect before building:** before significant changes, read the relevant code, actual data schemas/units/timestamps/missing values, and existing experiments.
 - **Smallest measurable step:** simple baselines before complex models; every experiment has a hypothesis and a measurable outcome under identical validation conditions. Preserve working baselines.
-- **Skills:** user-level and project-agnostic (`probe`, `spec`, `implement`, `check`, `refactor`, `commit`, `ship`); this project's policy is the Workflow Profile in §7. Individual slash invocations execute only that skill and halt for user review; `/ship` is the explicit autonomy opt-in for the approved implement → check → commit chain. Specs live under `docs/specs/` (gitignored).
+- **Skills:** user-level and project-agnostic (`probe`, `spec`, `implement`, `check`, `refactor`, `commit`, `land`); this project's policy is the Workflow Profile in §7. Individual slash invocations execute only that skill and halt for user review; `/land` is the explicit autonomy opt-in for the approved implement → check → commit chain. Specs live under `docs/specs/` (gitignored).
 - **Workspace hygiene:** temporary files and exploration stay in `scratch/`. Never commit raw data, model checkpoints, caches, or large generated files; never overwrite original data.
 
 ## 4. Toolchain & Verification
